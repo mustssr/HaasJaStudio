@@ -1,0 +1,16 @@
+# Python / 构建缓存
+__pycache__/
+*.pyc
+*.pyo
+*.log
+build/
+dist/
+
+# 构建产物（由 tools/build_package.py 生成）
+HaasSubtitleStudio.exe
+
+# 大体积第三方运行时与模型（按 README 自行准备）
+speech-0.20.0/
+models/*.gguf
+models/whisper-vad/whisper_vad.onnx
+tools/ffmpeg/
